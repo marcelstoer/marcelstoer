@@ -33,11 +33,11 @@ Here are some ideas to get you started:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2254](https://github.com/swagger-api/swagger-parser/pull/2254#issuecomment-6972700110) in [swagger-api/swagger-parser](https://github.com/swagger-api/swagger-parser)
-2. 🗣 Commented on [#1302](https://github.com/mc1arke/sonarqube-community-branch-plugin/pull/1302#issuecomment-6762763415) in [mc1arke/sonarqube-community-branch-plugin](https://github.com/mc1arke/sonarqube-community-branch-plugin)
-3. ℹ️ Labeled PR [#3710](https://github.com/nodemcu/nodemcu-firmware/pull/3710) in [nodemcu/nodemcu-firmware](https://github.com/nodemcu/nodemcu-firmware)
-4. 🔒 Closed issue [#1995](https://github.com/blakadder/templates/issues/1995) in [blakadder/templates](https://github.com/blakadder/templates)
-5. 🗣 Commented on [#8868](https://github.com/dependency-check/DependencyCheck/pull/8868#issuecomment-6559943208) in [dependency-check/DependencyCheck](https://github.com/dependency-check/DependencyCheck)
+1. 🗣 Commented on [#20795](https://github.com/OpenAPITools/openapi-generator/issues/20795#issuecomment-7531682569) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
+2. 🗣 Commented on [#20902](https://github.com/OpenAPITools/openapi-generator/pull/20902#issuecomment-7531648970) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
+3. 💪 Opened PR [#26017](https://github.com/OpenAPITools/openapi-generator/pull/26017) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
+4. 🗣 Commented on [#2254](https://github.com/swagger-api/swagger-parser/pull/2254#issuecomment-6972700110) in [swagger-api/swagger-parser](https://github.com/swagger-api/swagger-parser)
+5. 🗣 Commented on [#1302](https://github.com/mc1arke/sonarqube-community-branch-plugin/pull/1302#issuecomment-6762763415) in [mc1arke/sonarqube-community-branch-plugin](https://github.com/mc1arke/sonarqube-community-branch-plugin)
 6. 🔒 Closed issue [#421](https://github.com/ThingPulse/esp8266-oled-ssd1306/issues/421) in [ThingPulse/esp8266-oled-ssd1306](https://github.com/ThingPulse/esp8266-oled-ssd1306)
 7. 🗣 Commented on [#432](https://github.com/ThingPulse/esp8266-oled-ssd1306/pull/432#issuecomment-6542397352) in [ThingPulse/esp8266-oled-ssd1306](https://github.com/ThingPulse/esp8266-oled-ssd1306)
 8. ❗ Opened issue [#433](https://github.com/ThingPulse/esp8266-oled-ssd1306/issues/433) in [ThingPulse/esp8266-oled-ssd1306](https://github.com/ThingPulse/esp8266-oled-ssd1306)
