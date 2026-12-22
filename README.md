@@ -33,14 +33,14 @@ Here are some ideas to get you started:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/ti8m/elements/pull/6) in [ti8m/elements](https://github.com/ti8m/elements)
-2. ❌ Closed PR [#5](https://github.com/ti8m/elements/pull/5) in [ti8m/elements](https://github.com/ti8m/elements)
-3. 💪 Opened PR [#6](https://github.com/ti8m/elements/pull/6) in [ti8m/elements](https://github.com/ti8m/elements)
-4. 🗣 Commented on [#26017](https://github.com/OpenAPITools/openapi-generator/pull/26017#issuecomment-7545442218) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
-5. 🗣 Commented on [#20795](https://github.com/OpenAPITools/openapi-generator/issues/20795#issuecomment-7531682569) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
-6. 🗣 Commented on [#20902](https://github.com/OpenAPITools/openapi-generator/pull/20902#issuecomment-7531648970) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
-7. 💪 Opened PR [#26017](https://github.com/OpenAPITools/openapi-generator/pull/26017) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
-8. 🗣 Commented on [#2254](https://github.com/swagger-api/swagger-parser/pull/2254#issuecomment-6972700110) in [swagger-api/swagger-parser](https://github.com/swagger-api/swagger-parser)
+1. 💪 Opened PR [#13039](https://github.com/github/advisory-database/pull/13039) in [github/advisory-database](https://github.com/github/advisory-database)
+2. 🎉 Merged PR [#6](https://github.com/ti8m/elements/pull/6) in [ti8m/elements](https://github.com/ti8m/elements)
+3. ❌ Closed PR [#5](https://github.com/ti8m/elements/pull/5) in [ti8m/elements](https://github.com/ti8m/elements)
+4. 💪 Opened PR [#6](https://github.com/ti8m/elements/pull/6) in [ti8m/elements](https://github.com/ti8m/elements)
+5. 🗣 Commented on [#26017](https://github.com/OpenAPITools/openapi-generator/pull/26017#issuecomment-7545442218) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
+6. 🗣 Commented on [#20795](https://github.com/OpenAPITools/openapi-generator/issues/20795#issuecomment-7531682569) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
+7. 🗣 Commented on [#20902](https://github.com/OpenAPITools/openapi-generator/pull/20902#issuecomment-7531648970) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
+8. 💪 Opened PR [#26017](https://github.com/OpenAPITools/openapi-generator/pull/26017) in [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
 9. 🗣 Commented on [#8859](https://github.com/dependency-check/DependencyCheck/issues/8859#issuecomment-6419272150) in [dependency-check/DependencyCheck](https://github.com/dependency-check/DependencyCheck)
 10. 🗣 Commented on [#8859](https://github.com/dependency-check/DependencyCheck/issues/8859#issuecomment-6416296112) in [dependency-check/DependencyCheck](https://github.com/dependency-check/DependencyCheck)
 11. 🎉 Merged PR [#1300](https://github.com/mc1arke/sonarqube-community-branch-plugin/pull/1300) in [mc1arke/sonarqube-community-branch-plugin](https://github.com/mc1arke/sonarqube-community-branch-plugin)
