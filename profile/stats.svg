@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Marcel St&#246;r's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 1944, Total Commits  (last year) : 77, Total PRs: 357, Total Issues: 610, Contributed to (last year): 19</desc>
+        <desc id="descId">Total Stars Earned: 1945, Total Commits  (last year) : 83, Total PRs: 358, Total Issues: 610, Contributed to (last year): 19</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 36.9199848244631;
+        stroke-dashoffset: 36.35458482814211;
       }
     }
   
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >77</text>
+      >83</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >357</text>
+      >358</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
